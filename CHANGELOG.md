@@ -5,6 +5,11 @@ Materialplaner und Productionplaner tragen immer dieselbe Versionsnummer.
 
 ## [Unveröffentlicht]
 
+## [0.3.0-beta.2] – 2026-12-01
+
+- Im Browser optional beide Apps in einem Fenster: `https://<server>/planer/` mit einem Menü für Aufträge, Material und Lager, Wechsel ohne Neuladen. Die getrennten Apps bleiben; ein Knopf oben rechts wechselt an derselben Stelle zwischen „zusammen“ und „getrennt“, ohne neue Anmeldung
+- Neue Benutzer bekommen ein Startpasswort und müssen es bei der ersten Anmeldung ändern; Admins können Passwörter zurücksetzen
+
 ## [0.3.0-beta.1] – 2026-11-15
 
 - Gleichzeitig arbeiten: Speichert jemand anderes denselben Datensatz, siehst du ein Band mit „Neu laden“ oder „Meine Eingaben behalten“; beim Speichern einen Vergleich „Deine Werte | Aktuelle Werte“ statt still zu überschreiben
