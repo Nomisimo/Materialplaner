@@ -5,6 +5,10 @@ Materialplaner und Productionplaner tragen immer dieselbe Versionsnummer.
 
 ## [Unveröffentlicht]
 
+- Handy-Scanner: das Handy als Scanner mit der Kamera unter `/scanner` (Produktion, Ausgang, Eingang, Schnell-Ausgang); Freischaltung pro Benutzer in Verwaltung › Benutzer, Knopf mit QR-Code in der Kopfleiste
+- Beide Apps optional als eine Browser-App unter `/planer/`
+- Startpasswort mit Wechselpflicht, Admin setzt Passwörter zurück
+
 ## [0.3.0-beta.1] – 2026-11-15
 
 - Gleichzeitig arbeiten: Speichert jemand anderes denselben Datensatz, siehst du ein Band mit „Neu laden“ oder „Meine Eingaben behalten“; beim Speichern einen Vergleich „Deine Werte | Aktuelle Werte“ statt still zu überschreiben
